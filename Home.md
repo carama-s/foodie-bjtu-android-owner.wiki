@@ -18,6 +18,7 @@ Foodie owner allows restaurant owners to inform their restaurants and offer deal
 
 ![Add restaurant](http://img11.hostingpics.net/pics/604649Screenshot20150806161903.png)
 
+![Scan offers](http://img11.hostingpics.net/pics/625970Screenshot20150806162214.png)
 
 ![Valid Offer](http://img11.hostingpics.net/pics/407210Screenshot20150806161818.png)
 
